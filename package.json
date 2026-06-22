@@ -1,0 +1,43 @@
+{
+  "name": "hctctl",
+  "version": "2.0.18",
+  "description": "HCT Agent 资源管理器 — 统一管理 skills / MCP servers / plugins",
+  "type": "module",
+  "bin": {
+    "hctctl": "dist/cli.js",
+    "skillshct": "dist/skillshct-shim.js"
+  },
+  "files": [
+    "dist",
+    "package.json",
+    "README.md",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "start": "node dist/cli.js",
+    "prepublishOnly": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Lintao-Yuan/AI-hub-cli.git"
+  },
+  "dependencies": {
+    "@types/cross-spawn": "^6.0.6",
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "cross-spawn": "^7.0.6",
+    "open": "^10.1.0",
+    "ora": "^8.1.0",
+    "smol-toml": "^1.6.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsup": "^8.3.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
